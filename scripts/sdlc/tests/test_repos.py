@@ -94,7 +94,7 @@ class TestRealManifest(unittest.TestCase):
         self.assertEqual(runs["mobile"], ["dart analyze"])
         for key in ("core", "shukhee", "coaching"):
             self.assertEqual(runs[key], ["ruff check"], key)
-        self.assertEqual(runs["ai"], ["ruff check --isolated"])
+        self.assertEqual(runs["ai"], ["ruff check --isolated --select E4,E7,E9,F"])
         self.assertEqual(runs["coaching-android"], [])
         self.assertEqual(runs["coaching-dashboard"], ["npx --no eslint", "npx --no prettier --check"])
         for key in EXPECTED_KEYS:
