@@ -38,6 +38,7 @@ MANUAL_SKILLS = WORKFLOW_SKILLS | HUB_SKILLS
 AREA_STATUS_SKILLS = {"lw-frappe-status", "lw-ai-status", "lw-coaching-status"}
 AREA_ACTION_SKILLS = {
     "lw-mobile-start",
+    "lw-mobile-run",
     "lw-mobile-fresh-launch",
     "lw-mobile-e2e",
     "lw-mobile-release",
