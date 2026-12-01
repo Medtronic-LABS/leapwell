@@ -23,3 +23,6 @@ dist/
 
 # Frappe dev env data (bench, MariaDB, APFS sparse image)
 /env/frappe/development/
+
+# Personal notes (Jira task log etc.) - never commit
+/.ignored/
