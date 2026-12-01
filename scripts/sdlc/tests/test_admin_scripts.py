@@ -222,7 +222,8 @@ class AdminScriptsTest(unittest.TestCase):
             self.assertEqual(r.returncode, 0, r.stderr)
             calls = log.read_text()
             self.assertIn("issueTypes(first: 50)", calls.split("project link", 1)[0], "state is read before any write")
-            self.assertEqual(calls.count("project link 4"), 8)
+            # the tracker plus every code repo in the manifest
+            self.assertEqual(calls.count("project link 4"), 1 + len(repos.load().repos))
             self.assertIn("createIssueType", calls)
             self.assertIn("api graphql --input -", calls)
             self.assertNotIn("singleSelectOptions", calls)
