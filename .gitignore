@@ -21,7 +21,7 @@ dist/
 .DS_Store
 .superpowers/
 
-# Frappe dev env data (bench, MariaDB, APFS sparse image)
+# Frappe dev env data (the bench)
 /env/frappe/development/
 
 # Personal notes (Jira task log etc.) - never commit
