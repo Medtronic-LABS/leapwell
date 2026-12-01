@@ -223,7 +223,7 @@ Process skills you run:
 | `/lw-release <repo>` | Release checklist and notes |
 | `/lw-wiki <page>` | Edit the live GitHub Wiki (shows the diff, pushes on "yes") |
 
-Run skills (all take no decisions for you; each states what it will run): `lw-mobile-start`, `lw-mobile-fresh-launch`,
+Run skills (all take no decisions for you; each states what it will run): `lw-mobile-start`, `lw-mobile-run`, `lw-mobile-fresh-launch`,
 `lw-mobile-e2e`, `lw-mobile-release`, `lw-frappe-setup`, `lw-frappe-start`, `lw-frappe-stop`, `lw-frappe-status`,
 `lw-ai-start`, `lw-ai-stop`, `lw-ai-status`, `lw-ai-test`, `lw-coaching-start`, `lw-coaching-stop`,
 `lw-coaching-status`, `lw-coaching-android-build`.

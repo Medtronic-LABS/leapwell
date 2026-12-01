@@ -68,6 +68,7 @@ Run skills by area (all run builds or services; they only act when invoked):
 | Skill | Purpose |
 |---|---|
 | `lw-mobile-start` | Debug APK build, install and launch on an emulator or device |
+| `lw-mobile-run` | `flutter run` on an emulator or device: incremental, no APK install step |
 | `lw-mobile-fresh-launch` | Clean build, uninstall, install, launch |
 | `lw-mobile-e2e` | Playwright end-to-end suite against a Flutter web build |
 | `lw-mobile-release` | Release artifact for dev, training or playstore (builds only) |
