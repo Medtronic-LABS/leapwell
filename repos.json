@@ -54,7 +54,7 @@
       "name": "leapfrog-ai-service",
       "area": "AI Scribe",
       "stack": "Python FastAPI",
-      "lint_rules": [{"files": ["*.py"], "run": "ruff check --isolated"}],
+      "lint_rules": [{"files": ["*.py"], "run": "ruff check --isolated --select E4,E7,E9,F"}],
       "integration_branch": "develop",
       "protected_branches": ["develop", "main"],
       "notes": "no build step",
