@@ -11,6 +11,7 @@ bench tree. It is the workspace clone:
 | `leapwell_telemetry` | `repos/frappe_leapwell_telemetry` | `/workspace-apps/leapwell_telemetry` |
 | `uhis` | `repos/frappe_uhis` | `/workspace-apps/uhis` |
 | `card_studio` | `repos/frappe_card_studio` | `/workspace-apps/card_studio` |
+| `spice_next_ai` | `repos/spice_next_ai` | `/workspace-apps/spice_next_ai` |
 
 The setup script links each mount into `frappe-bench/apps/`, runs `pip install -e` and `install-app`, so edits
 in `repos/<name>` show up in the bench immediately. (The mounts sit outside the bench tree because `bench init`
@@ -30,7 +31,7 @@ bash frappe_setup.sh --restart
 bash frappe_setup.sh --help     # works without Docker
 ```
 
-Prerequisites: Docker Desktop (compose v2) and the five clones (`/lw-setup` from the leapwell root).
+Prerequisites: Docker Desktop (compose v2) and the six clones (`/lw-setup` from the leapwell root).
 The script refuses to run without `.env`. `.env` is gitignored; `.env.example` holds local-only placeholders
 (`DB_ROOT_PASSWORD`, `ADMIN_PASSWORD`, `SITE_NAME`, `FRAPPE_BRANCH`).
 

@@ -157,7 +157,7 @@
       "lint_rules": [{"files": ["*.py"], "run": "ruff check"}],
       "integration_branch": "develop",
       "protected_branches": ["develop", "main"],
-      "notes": "needs the frappe env (env/frappe) and requires spice_next_core; not yet wired into env/frappe; NABA, assistant, visit briefing and card scan endpoints",
+      "notes": "needs the frappe env (env/frappe) and requires spice_next_core; NABA, assistant, visit briefing and card scan endpoints",
       "verify": {
         "test": "bench --site {site} run-tests --app spice_next_ai",
         "lint": "ruff check .",

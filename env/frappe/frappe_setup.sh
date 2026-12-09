@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Local Frappe bench for the LeapWell Frappe apps (frappe_spice_next_core, leapwell_shukhee_integration,
-# frappe_leapwell_telemetry, frappe_uhis, frappe_card_studio).
+# frappe_leapwell_telemetry, frappe_uhis, frappe_card_studio, spice_next_ai).
 # The app source is the workspace clone under ../../repos, bind-mounted into the backend container.
 #
 # Usage: bash frappe_setup.sh [--start | --stop | --restart | --status | --help]
@@ -44,6 +44,7 @@ WORKSPACE_APPS=(
   "leapwell_telemetry:frappe_leapwell_telemetry"
   "uhis:frappe_uhis"
   "card_studio:frappe_card_studio"
+  "spice_next_ai:spice_next_ai"
 )
 
 DO_START=false; DO_STOP=false; DO_RESTART=false; DO_STATUS=false
@@ -82,7 +83,7 @@ check_workspace_apps() {
   local entry clone
   for entry in "${WORKSPACE_APPS[@]}"; do
     clone="${entry#*:}"
-    [[ -d "../../repos/$clone" ]] || error "repos/$clone is missing. Run /lw-setup (or: bash scripts/workspace/setup.sh --only core,shukhee,telemetry,uhis,card-studio-frappe) from the leapwell root."
+    [[ -d "../../repos/$clone" ]] || error "repos/$clone is missing. Run /lw-setup (or: bash scripts/workspace/setup.sh --only core,shukhee,telemetry,uhis,card-studio-frappe,next-ai) from the leapwell root."
   done
 }
 

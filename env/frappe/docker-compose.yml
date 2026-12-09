@@ -18,6 +18,7 @@ services:
       - ../../repos/frappe_card_studio:/workspace-apps/card_studio
       - ../../repos/frappe_leapwell_telemetry:/workspace-apps/leapwell_telemetry
       - ../../repos/frappe_uhis:/workspace-apps/uhis
+      - ../../repos/spice_next_ai:/workspace-apps/spice_next_ai
     environment:
       - SHELL=/bin/bash
     # socket.io looks the user up at the site's own URL (nginx sets it as the Origin): the site name must reach the
