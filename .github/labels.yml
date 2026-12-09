@@ -147,3 +147,6 @@
 - name: status:triage
   color: "FBCA04"
   description: "Repo or component unknown; a developer routes it"
+- name: area:next-ai
+  color: "1D76DB"
+  description: "AI features Frappe app: NABA, assistant, briefing, card scan (spice_next_ai)"
