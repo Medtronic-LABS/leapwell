@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Local Frappe bench for the LeapWell Frappe apps (frappe_spice_next_core, leapwell_shukhee_integration,
-# frappe_leapwell_telemetry, frappe_uhis, frappe_card_studio).
+# frappe_leapwell_telemetry, frappe_uhis, frappe_card_studio, spice_next_ai).
 # The app source is the workspace clone under ../../repos, bind-mounted into the backend container.
 #
 # Usage: bash frappe_setup.sh [--start | --stop | --restart | --status | --help]
@@ -27,7 +27,7 @@ Usage: bash frappe_setup.sh [--start | --stop | --restart | --status | --help]
   --status    container states, HTTP check, PostgreSQL check, recent backend logs
   --help      this text
 
-Needs a .env next to this script (cp .env.example .env) and the workspace clones of the five Frappe
+Needs a .env next to this script (cp .env.example .env) and the workspace clones of the six Frappe
 apps under repos/ (run /lw-setup).
 USAGE
 }
@@ -37,11 +37,12 @@ cd "$SCRIPT_DIR"
 
 BENCH_HOME="/home/frappe/frappe-bench"
 # <bench app name>:<workspace clone under ../../repos>, in install order: shukhee and telemetry require
-# spice_next_core, uhis requires all three.
+# spice_next_core, spice_next_ai requires spice_next_core, uhis requires all four.
 WORKSPACE_APPS=(
   "spice_next_core:frappe_spice_next_core"
   "shukhee_integration:leapwell_shukhee_integration"
   "leapwell_telemetry:frappe_leapwell_telemetry"
+  "spice_next_ai:spice_next_ai"
   "uhis:frappe_uhis"
   "card_studio:frappe_card_studio"
 )
@@ -82,7 +83,7 @@ check_workspace_apps() {
   local entry clone
   for entry in "${WORKSPACE_APPS[@]}"; do
     clone="${entry#*:}"
-    [[ -d "../../repos/$clone" ]] || error "repos/$clone is missing. Run /lw-setup (or: bash scripts/workspace/setup.sh --only core,shukhee,telemetry,uhis,card-studio-frappe) from the leapwell root."
+    [[ -d "../../repos/$clone" ]] || error "repos/$clone is missing. Run /lw-setup (or: bash scripts/workspace/setup.sh --only core,shukhee,telemetry,uhis,card-studio-frappe,next-ai) from the leapwell root."
   done
 }
 

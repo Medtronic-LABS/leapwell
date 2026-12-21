@@ -81,6 +81,7 @@ In Claude Code inside the leapwell checkout, also run the repo's checker on the 
 | `area:card-studio` | Card Studio trainer and card-pack format (card-studio) |
 | `area:telemetry` | AI Scribe usage telemetry in Frappe (frappe_leapwell_telemetry) |
 | `area:uhis` | UHIS umbrella Frappe app: branding and workspaces (frappe_uhis) |
+| `area:next-ai` | AI features Frappe app: NABA, assistant, visit briefing, card scan (spice_next_ai) |
 
 ### 6. Preview and confirm
 Show the complete issue exactly as it will be filed:

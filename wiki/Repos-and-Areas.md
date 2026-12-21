@@ -1,6 +1,6 @@
 # Repos and areas
 
-LeapWell code lives in eleven repositories under the Medtronic-LABS org. The authoritative table (integration
+LeapWell code lives in twelve repositories under the Medtronic-LABS org. The authoritative table (integration
 branches, verify commands) is [REPOS.md](https://github.com/Medtronic-LABS/leapwell/blob/main/docs/process/REPOS.md).
 
 | Area | Repo | Stack | What it holds |
@@ -16,6 +16,7 @@ branches, verify commands) is [REPOS.md](https://github.com/Medtronic-LABS/leapw
 | Card OCR | [card-studio](https://github.com/Medtronic-LABS/card-studio) | Python | Stand-alone Card Studio, the trainer and the card-pack format |
 | Frappe apps | [frappe_leapwell_telemetry](https://github.com/Medtronic-LABS/frappe_leapwell_telemetry) | Frappe (Python) | Opt-in usage and quality telemetry for AI Scribe |
 | Frappe apps | [frappe_uhis](https://github.com/Medtronic-LABS/frappe_uhis) | Frappe (Python) | Umbrella app: branding, landing workspaces and the dock |
+| Frappe apps | [spice_next_ai](https://github.com/Medtronic-LABS/spice_next_ai) | Frappe (Python) | AI features: NABA, assistant, visit briefing, card scan (private repo) |
 
 ## Features to repos
 
@@ -32,5 +33,5 @@ branches, verify commands) is [REPOS.md](https://github.com/Medtronic-LABS/leapw
 ## Tickets and labels
 
 Everything is filed in leapwell. Each repo has an `area:<key>` label (`area:mobile`, `area:core`, `area:shukhee`,
-`area:ai`, `area:coaching`, `area:coaching-android`, `area:coaching-dashboard`, `area:card-studio-frappe`, `area:card-studio`, `area:telemetry`, `area:uhis`). A developer routes a ticket
+`area:ai`, `area:coaching`, `area:coaching-android`, `area:coaching-dashboard`, `area:card-studio-frappe`, `area:card-studio`, `area:telemetry`, `area:uhis`, `area:next-ai`). A developer routes a ticket
 into one sub-issue per affected repo.

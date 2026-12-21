@@ -22,6 +22,7 @@ EXPECTED_KEYS = [
     "card-studio",
     "telemetry",
     "uhis",
+    "next-ai",
 ]
 INTEGRATION = {
     "mobile": "develop",
@@ -35,6 +36,7 @@ INTEGRATION = {
     "card-studio": "main",
     "telemetry": "main",
     "uhis": "main",
+    "next-ai": "develop",
 }
 
 
